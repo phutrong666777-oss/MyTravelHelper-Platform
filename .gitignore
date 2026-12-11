@@ -1,0 +1,15 @@
+# Python virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+
+# Secrets & local configuration
+.env
+firebase-service-account.json
+.streamlit/secrets.toml
+
+# Submission archives & backup folders
+*.zip
+25127534_W10_14/
