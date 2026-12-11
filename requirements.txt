@@ -5,3 +5,8 @@ streamlit
 huggingface_hub
 sentencepiece
 protobuf
+fastapi
+uvicorn
+firebase-admin
+requests
+python-dotenv
